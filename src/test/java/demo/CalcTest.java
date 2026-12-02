@@ -4,17 +4,16 @@ import static org.junit.jupiter.api.Assertions.assertEquals;
 
 import org.junit.jupiter.api.Test;
 
+/** Tests de la calculatrice : le deuxième échoue volontairement (JUnit -> BLOCKER). */
 class CalcTest {
 
-    private final Calc calc = new Calc();
-
     @Test
-    void addsTwoNumbers() {
-        assertEquals(5, calc.add(2, 3));
+    void additionne() {
+        assertEquals(4, new Calc().add(2, 2));
     }
 
     @Test
-    void subtractsTwoNumbers() {
-        assertEquals(-1, calc.subtract(2, 3));
+    void echecVolontaire() {
+        assertEquals(5, new Calc().add(2, 2));
     }
 }
