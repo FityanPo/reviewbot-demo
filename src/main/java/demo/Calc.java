@@ -49,6 +49,7 @@ public class Calc {
         else if (n == 0) { result = "zero"; }
         else { result = "grand"; }
         List<String> unused = new ArrayList<>(); // variable inutilisée (PMD -> MINOR)
+        var test = 10;
         return result;
     }
 }
