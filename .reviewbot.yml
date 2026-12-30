@@ -1,12 +1,12 @@
 analyses:
-  javadoc: false
-  junit: false
-  checkstyle: false
-  pmd: false
-  spotbugs: false
-  errorprone: false
-  jacoco: false
-  pom: false
+  javadoc: true
+  junit: true
+  checkstyle: true
+  pmd: true
+  spotbugs: true
+  errorprone: true
+  jacoco: true
+  pom: true
 forbidden_paths:
   - secrets
   - src/main/resources/private
